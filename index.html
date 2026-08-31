@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>R1Tech - Insurance Solutions</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Cdefs%3E%3ClinearGradient id='grad1' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' style='stop-color:%23001F7A;stop-opacity:1' /%3E%3Cstop offset='100%25' style='stop-color:%230066CC;stop-opacity:1' /%3E%3C/linearGradient%3E%3C/defs%3E%3Ctext x='50%25' y='50%25' font-size='80' font-weight='bold' text-anchor='middle' dominant-baseline='middle' fill='url(%23grad1)'%3ER1%3C/text%3E%3Ccircle cx='150' cy='50' r='30' fill='%23FF6600'/%3E%3Cpolygon points='150,20 170,50 150,80 130,50' fill='%23FF3333'/%3E%3C/svg%3E" alt="R1Tech Logo" class="logo-img">
+                <span class="logo-text">R1Tech</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">HOME</a></li>
+                <li class="dropdown">
+                    <a href="#services">SERVICES <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown-menu">
+                        <a href="vehicle-insurance.html">Vehicle Insurance</a>
+                        <a href="travel-insurance.html">Travel Insurance</a>
+                        <a href="health-insurance.html">Health Insurance</a>
+                    </div>
+                </li>
+                <li><a href="about.html">ABOUT</a></li>
+                <li><a href="gallery.html">GALLERY</a></li>
+                <li class="dropdown">
+                    <a href="#more">PAGES <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown-menu">
+                        <a href="terms.html">Terms & Conditions</a>
+                        <a href="privacy.html">Privacy Policy</a>
+                        <a href="disclaimer.html">Disclaimer</a>
+                        <a href="refund.html">Refund & Cancellations</a>
+                    </div>
+                </li>
+                <li><a href="contact.html">CONTACT</a></li>
+                <li><a href="login.html" class="btn-login">LOGIN</a></li>
+            </ul>
+            <div class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Let's Get Your Auto Car Insurance Protection</h1>
+            <p class="hero-subtitle">Comprehensive coverage for all your insurance needs</p>
+            <button class="btn-primary" onclick="document.getElementById('calculator').scrollIntoView({behavior: 'smooth'})">CALCULATION NOW</button>
+        </div>
+        <div class="hero-overlay"></div>
+    </section>
+
+    <!-- Insurance Calculator Section -->
+    <section id="calculator" class="calculator-section">
+        <div class="container">
+            <h2>Quick Insurance Calculator</h2>
+            <form class="calculator-form">
+                <div class="form-group">
+                    <label>Select Insurance Type</label>
+                    <select id="insuranceType" required>
+                        <option value="">Choose Insurance Type</option>
+                        <option value="vehicle">Vehicle Insurance</option>
+                        <option value="travel">Travel Insurance</option>
+                        <option value="health">Health Insurance</option>
+                    </select>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Your Name</label>
+                        <input type="text" placeholder="Enter your name" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Email Address</label>
+                        <input type="email" placeholder="Enter your email" required>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Phone Number</label>
+                        <input type="tel" placeholder="Enter your phone" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Coverage Amount</label>
+                        <input type="number" placeholder="Enter coverage amount" required>
+                    </div>
+                </div>
+                <button type="submit" class="btn-primary">Get Quote</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services">
+        <div class="container">
+            <h2 class="section-title">Our Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon vehicle-icon">
+                        <i class="fas fa-car"></i>
+                    </div>
+                    <h3>Vehicle Insurance</h3>
+                    <p>Comprehensive coverage for your car, bike, or commercial vehicle with affordable premiums</p>
+                    <a href="vehicle-insurance.html" class="btn-secondary">Learn More</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon travel-icon">
+                        <i class="fas fa-plane"></i>
+                    </div>
+                    <h3>Travel Insurance</h3>
+                    <p>Protect yourself while traveling domestically or internationally with our travel plans</p>
+                    <a href="travel-insurance.html" class="btn-secondary">Learn More</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon health-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Health Insurance</h3>
+                    <p>Complete health coverage for you and your family with cashless hospitalization benefits</p>
+                    <a href="health-insurance.html" class="btn-secondary">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog/News Section -->
+    <section class="blog-section">
+        <div class="container">
+            <h2 class="section-title">Latest News & Updates</h2>
+            <div class="blog-grid">
+                <div class="blog-card">
+                    <div class="blog-date">26 MAR</div>
+                    <div class="blog-image" style="background: linear-gradient(135deg, #FF6600, #FF3333);"></div>
+                    <div class="blog-content">
+                        <h3>Easy Claim Insurance Car</h3>
+                        <p>Our streamlined claims process ensures you get your insurance benefits quickly and hassle-free</p>
+                        <a href="#" class="btn-link">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="blog-card">
+                    <div class="blog-date">26 MAR</div>
+                    <div class="blog-image" style="background: linear-gradient(135deg, #0066CC, #001F7A);"></div>
+                    <div class="blog-content">
+                        <h3>Read The Policy First</h3>
+                        <p>Understanding your insurance policy ensures you make the most of your coverage benefits</p>
+                        <a href="#" class="btn-link">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="blog-card">
+                    <div class="blog-date">26 MAR</div>
+                    <div class="blog-image" style="background: linear-gradient(135deg, #9B3399, #FF6600);"></div>
+                    <div class="blog-content">
+                        <h3>Follow This Step Insurance</h3>
+                        <p>Simple steps to manage your insurance and get the maximum benefits from your plan</p>
+                        <a href="#" class="btn-link">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Subscribe to Our Newsletter</h2>
+                <p>Stay updated with latest insurance news and exclusive offers</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter your email address" required>
+                    <button type="submit" class="btn-primary">SUBSCRIBE</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h3>About R1Tech</h3>
+                    <p>R1Tech is a leading insurance provider offering comprehensive coverage solutions for vehicle, travel, and health insurance needs.</p>
+                    <div class="social-links">
+                        <a href="#" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" title="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="#" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Our Location</h3>
+                    <p><strong>Head Office</strong></p>
+                    <p>PLOT NO 239 BLOCK K, SECTOR 42<br>NEAR SECTOR 42-43 METRO STATION<br>Sector -45, Haryana, India - 122003</p>
+                    <p><strong>Phone:</strong> <a href="tel:01244646165">0124-4646165</a></p>
+                </div>
+                <div class="footer-section">
+                    <h3>Stay In Touch</h3>
+                    <p><strong>Email:</strong> <a href="mailto:info@r1tech.in">info@r1tech.in</a></p>
+                    <p><strong>Registered Address</strong></p>
+                    <p>497, GALI NO 3, KRISHNA KUNJ<br>NAYAGAON GURUGRAM<br>Haryana-122102</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Homepage</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="terms.html">Terms & Conditions</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="disclaimer.html">Disclaimer</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 R1Tech. All rights reserved. | <a href="terms.html">Terms of Use</a> | <a href="privacy.html">Privacy Policy</a> | <a href="disclaimer.html">Disclaimer</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
